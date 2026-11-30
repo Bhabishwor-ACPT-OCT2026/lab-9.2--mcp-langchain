@@ -1,7 +1,5 @@
 # Agents that speak MCP fluently
 
-**Track:** Module 3 — RAG, LangChain, agents · **When:** Week 4, Day 5 · **Status:** Required
-
 This repository contains everything you need for this lab.
 
 ## Files
