@@ -1,0 +1,4 @@
+Client Policy Document: NovaTech Support
+Refund Window: 17 calendar days from the invoice date.
+Refund Contact Email: billing-desk@novatech-example.internal
+Restocking Fee: 4.5% for opened hardware kits.
